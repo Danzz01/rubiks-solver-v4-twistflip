@@ -1,0 +1,12 @@
+Rubik's Cube solver v3 for make.fun bounty rubiks-cube-solver-01-run-20261129.
+
+The solver is Herbert Kociemba's two-phase algorithm as the competition kit ships it
+(baselines/two-phase/cube.mjs and twophase.mjs), inlined into a single main.ts. That code
+is a port of cubejs 1.3.2 (MIT), with this attribution:
+
+  cubejs — Copyright (c) 2013-2017 Petri Lehtinen <petri@digip.org>,
+  Copyright (c) 2018 Ludovic Fernandez. MIT License (see LICENSE).
+
+The six-view driver (forward / inverse / rotF / rotR / inverse-of-rotF / inverse-of-rotR,
+keeping the shortest verified solution) and the whole-cube rotation machinery were written
+for this entry.
